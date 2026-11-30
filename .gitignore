@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+build/
+build-*/
+.west/
+config/hardware.local.json
+results/environment.local.json
+tmp/
+data/synthetic/raw/
+data/synthetic/processed/
+docs/Petunjuk UAS Instrumentasi Waktu Nyata.pdf

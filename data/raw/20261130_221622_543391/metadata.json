@@ -1,0 +1,11 @@
+{
+  "synthetic": false,
+  "protocol": "legacy-unversioned",
+  "baud": 115200,
+  "clock_sync": false,
+  "firmware_final_temperature_c": 40,
+  "deadline_available": false,
+  "sequential_baseline_available": false,
+  "port1": "COM15",
+  "port2": "COM16"
+}

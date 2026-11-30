@@ -1,0 +1,76 @@
+{
+  "duration_s": 35.344000000011874,
+  "session_id": "20261130_214134_595174",
+  "synthetic": false,
+  "data_packets": {
+    "1": 93,
+    "2": 89
+  },
+  "trace_packets": 275,
+  "matched": 89,
+  "invalid": 0,
+  "heartbeat_count": 558,
+  "max_heartbeat_interval_s": 0.139999999984866,
+  "loss": {
+    "1": 0,
+    "2": 4
+  },
+  "status": {
+    "1": "COM15: terputus",
+    "2": "COM16: terputus"
+  },
+  "status_history": [
+    {
+      "board": 1,
+      "message": "Offline"
+    },
+    {
+      "board": 2,
+      "message": "Offline"
+    },
+    {
+      "board": 2,
+      "message": "COM16: terhubung; menunggu telemetry"
+    },
+    {
+      "board": 1,
+      "message": "COM15: terhubung; menunggu telemetry"
+    },
+    {
+      "board": 2,
+      "message": "Offline"
+    },
+    {
+      "board": 2,
+      "message": "COM16: terputus"
+    },
+    {
+      "board": 2,
+      "message": "Offline"
+    },
+    {
+      "board": 2,
+      "message": "COM16: terhubung; menunggu telemetry"
+    },
+    {
+      "board": 1,
+      "message": "Offline"
+    },
+    {
+      "board": 2,
+      "message": "Offline"
+    },
+    {
+      "board": 1,
+      "message": "COM15: terputus"
+    },
+    {
+      "board": 2,
+      "message": "COM16: terputus"
+    }
+  ],
+  "temperature_c": {
+    "1": 32.5,
+    "2": 32.5
+  }
+}

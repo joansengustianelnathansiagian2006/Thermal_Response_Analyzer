@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "hardware_verified": false,
+  "esp32_1": {
+    "role": "FreeRTOS acquisition",
+    "board": null,
+    "soc": null,
+    "core_count": null,
+    "arduino_fqbn": null,
+    "port": null,
+    "pins": null
+  },
+  "esp32_2": {
+    "role": "Zephyr processing",
+    "board": null,
+    "soc": null,
+    "core_count": null,
+    "zephyr_target": null,
+    "port": null,
+    "pins": null
+  },
+  "proposed_uart": {"baudrate": 115200, "data_bits": 8, "parity": "N", "stop_bits": 1, "flow_control": false}
+}

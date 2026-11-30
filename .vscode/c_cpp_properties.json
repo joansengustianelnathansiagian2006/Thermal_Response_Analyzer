@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "Zephyr ESP32",
+            "compileCommands": [
+                "${workspaceFolder}/firmware/esp32_zephyr/build/compile_commands.json"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++17"
+        }
+    ],
+    "version": 4
+}
